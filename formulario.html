@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Herói</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Cadastro de Herói</h2>
+
+        <form action="confirmacao.html" method="GET">
+
+            <h3>Informações Básicas</h3>
+
+            <label>Nome do Herói:</label>
+            <input type="text" name="nomeHeroi" required>
+
+            <label>Identidade Secreta:</label>
+            <input type="text" name="identidade">
+
+            <label>Idade:</label>
+            <input type="number" name="idade" min="0">
+
+            <label>Origem:</label>
+            <select name="origem" required>
+                <option value="">Selecione...</option>
+                <option>Humano</option>
+                <option>Mutante</option>
+                <option>Alienígena</option>
+                <option>Experimento Científico</option>
+                <option>Andróide / Ciborgue</option>
+                <option>Místico / Sobrenatural</option>
+            </select>
+
+            <h3>Poderes e Habilidades</h3>
+
+            <label>Poder Principal:</label>
+            <input type="text" name="poderPrincipal" required>
+
+            <label>Poderes Secundários:</label>
+            <textarea rows="3" name="poderesSec"></textarea>
+
+            <label>Nível de Poder:</label>
+            <select name="nivelPoder" required>
+                <option value="">Selecione...</option>
+                <option>Baixo</option>
+                <option>Médio</option>
+                <option>Alto</option>
+                <option>Extremo</option>
+                <option>Classe S / Fora de Escala</option>
+            </select>
+
+            <label>Fraquezas:</label>
+            <textarea rows="3" name="fraquezas"></textarea>
+
+            <h3>Dados da Equipe</h3>
+
+            <label>Faz parte de alguma equipe?</label>
+            <select name="temEquipe">
+                <option>Não</option>
+                <option>Sim</option>
+            </select>
+
+            <label>Nome da Equipe:</label>
+            <input type="text" name="nomeEquipe">
+
+            <label>Cargo na Equipe:</label>
+            <input type="text" name="cargoEquipe">
+
+            <h3>Características do Herói</h3>
+
+            <label>Altura (cm):</label>
+            <input type="number" name="altura" min="0">
+
+            <label>Peso (kg):</label>
+            <input type="number" name="peso" min="0">
+
+            <label>Tipo de Traje:</label>
+            <select name="traje">
+                <option>Clássico</option>
+                <option>Tático / Militar</option>
+                <option>Futurista</option>
+                <option>Místico</option>
+                <option>Espacial</option>
+                <option>Casual (sem traje)</option>
+            </select>
+
+            <label>Descrição do Herói:</label>
+            <textarea rows="4" name="descricao"></textarea>
+
+            <button type="submit" class="btn">Cadastrar Herói <link rel="stylesheet" href="confirmacao.html"></button>
+        </form>
+    </div>
+
+</body>
+</html>

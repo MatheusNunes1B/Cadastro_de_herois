@@ -1,0 +1,107 @@
+/* Reset simples */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Corpo e fundo */
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: url("img/heroi.png") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Caixa do formulário */
+.form-container {
+  width: 90%;
+  max-width: 850px;        /* largura máxima (desktop) */
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(6px);
+  padding: 42px 56px;
+  border-radius: 18px;
+  box-shadow: 0 6px 36px rgba(255,0,0,0.25);
+  color: #fff;
+}
+
+/* Títulos */
+h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #ff3333;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+h3 {
+  margin-top: 26px;
+  color: #ff4444;
+  border-left: 4px solid red;
+  padding-left: 10px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  font-size: 1.12rem;
+}
+
+/* Labels e campos */
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: 700;
+  color: #fff;
+  font-size: 0.98rem;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.88);
+  font-size: 1rem;
+  color: #111;
+}
+
+/* Textarea específica */
+textarea { resize: vertical; min-height: 90px; }
+
+/* Botão */
+.btn {
+  width: 100%;
+  margin-top: 28px;
+  padding: 14px;
+  background: linear-gradient(180deg, #ff3b3b 0%, #d92020 100%);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: 800;
+  font-size: 1.05rem;
+  transition: transform .18s ease, box-shadow .18s ease;
+  box-shadow: 0 6px 18px rgba(217,32,32,0.22);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(217,32,32,0.30);
+}
+
+/* Pequenos ajustes visuais para selects */
+select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, #666 50%), linear-gradient(135deg, #666 50%, transparent 50%); background-position: calc(100% - 18px) calc(1em + 2px), calc(100% - 13px) calc(1em + 2px); background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; padding-right: 36px; }
+
+/* Responsividade: telas menores */
+@media (max-width: 720px) {
+  .form-container { padding: 22px; max-width: 98%; width: 98%; }
+  h2 { font-size: 1.6rem; }
+  h3 { font-size: 1rem; }
+  input, select, textarea { font-size: 0.98rem; padding: 10px; }
+  .btn { padding: 12px; font-size: 1rem; }
+}

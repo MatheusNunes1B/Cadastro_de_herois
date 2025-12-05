@@ -1,0 +1,83 @@
+/* Configuração geral */
+body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    background: #0c0c0c;
+    color: white;
+}
+
+/* ------------------------ */
+/*        HEADER HERO       */
+/* ------------------------ */
+.hero-header {
+    position: relative;
+    text-align: center;
+
+    /* Coloque sua imagem aqui depois */
+    background: url("img/herois.jpg") center/cover no-repeat;
+
+    color: white;
+
+    /* Faz o header ocupar a tela inteira */
+    height: 100vh; /* ALTURA TOTAL DA TELA */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+/* Camada escura por cima da imagem */
+.hero-header .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+/* Conteúdo do header */
+.hero-header h1,
+.hero-header p,
+.hero-header .btn {
+    position: relative; /* Para ficar acima do overlay */
+}
+
+.hero-header h1 {
+    font-size: 3rem;
+    margin: 0;
+    text-shadow: 0 0 15px red;  
+}
+
+.hero-header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* Botão */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: red;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: darkred;
+    transform: scale(1.08);
+}
+
+/* ------------------------ */
+/*          FOOTER          */
+/* ------------------------ */
+footer {
+    background: #111;
+    text-align: center;
+    padding: 15px;
+    border-top: 3px solid red;
+}

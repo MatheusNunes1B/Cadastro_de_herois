@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmação do Cadastro</title>
+    <link rel="stylesheet" href="confirmacao.css">
+</head>
+<body>
+
+    <div class="confirm-container">
+        <h2>Herói Cadastrado com Sucesso!</h2>
+        <p class="sub">Confira abaixo os dados enviados:</p>
+
+        <div class="dados-box">
+
+            <p><strong>Nome do Herói:</strong> <span id="nomeHeroi"></span></p>
+            <p><strong>Identidade Secreta:</strong> <span id="identidade"></span></p>
+            <p><strong>Idade:</strong> <span id="idade"></span></p>
+            <p><strong>Origem:</strong> <span id="origem"></span></p>
+
+            <p><strong>Poder Principal:</strong> <span id="poderPrincipal"></span></p>
+            <p><strong>Poderes Secundários:</strong> <span id="poderesSec"></span></p>
+            <p><strong>Nível de Poder:</strong> <span id="nivelPoder"></span></p>
+            <p><strong>Fraquezas:</strong> <span id="fraquezas"></span></p>
+
+            <p><strong>Equipe:</strong> <span id="equipe"></span></p>
+            <p><strong>Nome da Equipe:</strong> <span id="nomeEquipe"></span></p>
+            <p><strong>Cargo na Equipe:</strong> <span id="cargoEquipe"></span></p>
+
+            <p><strong>Altura:</strong> <span id="altura"></span></p>
+            <p><strong>Peso:</strong> <span id="peso"></span></p>
+            <p><strong>Tipo de Traje:</strong> <span id="traje"></span></p>
+
+            <p><strong>Descrição:</strong> <span id="descricao"></span></p>
+
+        </div>
+
+        <a href="index.html" class="btn">Voltar ao Início</a>
+    </div>
+
+<script>
+    // Lê parâmetros enviados pela URL ?nomeHeroi=Batman etc.
+    const params = new URLSearchParams(window.location.search);
+
+    function preencher(id, campo) {
+        document.getElementById(id).textContent = params.get(campo) || "—";
+    }
+
+    preencher("nomeHeroi", "nomeHeroi");
+    preencher("identidade", "identidade");
+    preencher("idade", "idade");
+    preencher("origem", "origem");
+
+    preencher("poderPrincipal", "poderPrincipal");
+    preencher("poderesSec", "poderesSec");
+    preencher("nivelPoder", "nivelPoder");
+    preencher("fraquezas", "fraquezas");
+
+    preencher("equipe", "equipe");
+    preencher("nomeEquipe", "nomeEquipe");
+    preencher("cargoEquipe", "cargoEquipe");
+
+    preencher("altura", "altura");
+    preencher("peso", "peso");
+    preencher("traje", "traje");
+
+    preencher("descricao", "descricao");
+</script>
+
+</body>
+</html>

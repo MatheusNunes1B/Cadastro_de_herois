@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    background: url("img/heroi.png") center/cover no-repeat fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.confirm-container {
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(5px);
+    padding: 40px;
+    width: 700px;
+    border-radius: 18px;
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.4);
+}
+
+h2 {
+    text-align: center;
+    color: #ff3333;
+    font-size: 2rem;
+}
+
+.sub {
+    text-align: center;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+.dados-box p {
+    font-size: 1.05rem;
+    margin: 10px 0;
+}
+
+.dados-box strong {
+    color: #ff4444;
+}
+
+.btn {
+    display: block;
+    margin: 30px auto 0;
+    width: fit-content;
+    padding: 12px 25px;
+    background: red;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: darkred;
+    transform: scale(1.05);
+}
